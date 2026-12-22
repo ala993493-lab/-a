@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>روز پدر مبارک ❤️</title>
+<style>
+:root{--red:#e32636;--deep:#850d1c;--black:#090909;--soft:#171214}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:Tahoma,Arial,sans-serif;color:#fff;background:radial-gradient(circle at 50% 10%,#4b1019 0,#18090d 38%,#050505 78%);overflow-x:hidden}
+.wrap{width:min(900px,92%);margin:auto;padding:34px 0 50px;text-align:center;position:relative;z-index:1}
+.top{font-size:14px;letter-spacing:2px;color:#ffb4bb}
+h1{font-size:clamp(38px,8vw,76px);margin:22px 0 10px;line-height:1.4;text-shadow:0 0 24px #e3263680}
+h1 span{color:#ff4051}
+.subtitle{font-size:clamp(16px,3vw,21px);color:#f1dfe1;line-height:2}
+.heart{font-size:70px;margin:20px auto;filter:drop-shadow(0 0 18px #f22)}
+.card{margin:28px auto;background:linear-gradient(145deg,#1c1517,#0c0b0c);border:1px solid #9f2938;border-radius:24px;padding:28px 24px;max-width:680px;box-shadow:0 18px 55px #0009,0 0 30px #b21b2b25}
+.card h2{color:#ff6471;margin-top:0;font-size:25px}
+.message{font-size:18px;line-height:2.4;color:#f7e9ea}
+button{border:0;border-radius:999px;padding:15px 27px;font-size:16px;font-weight:bold;background:linear-gradient(135deg,#ff5363,#b50d23);color:white;cursor:pointer;box-shadow:0 8px 25px #e3263650;transition:.2s}
+button:hover{transform:translateY(-3px);filter:brightness(1.1)}
+#surprise{display:none;margin-top:22px;padding:20px;border-radius:16px;background:#310d13;color:#ffdce0;line-height:2;font-size:19px;border:1px dashed #fa6674}
+footer{margin-top:36px;color:#bd9da1;font-size:13px}
+.petal{position:fixed;top:-30px;color:#ed3147;opacity:.55;animation:fall linear infinite;z-index:0}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+@media(max-width:500px){.card{padding:23px 17px}.message{font-size:16px}.heart{font-size:58px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">یک تبریک کوچک، برای یک قهرمان بزرگ</div>
+  <div class="heart">❤️</div>
+  <h1>روز پدر <span>مبارک</span></h1>
+  <p class="subtitle">بابا جان، تو قهرمان همیشگی زندگی منی!</p>
+  <section class="card">
+    <h2>برای بهترین بابای دنیا</h2>
+    <p class="message">
+      بابای عزیزم،<br>
+      ممنونم برای تمام زحمت‌ها، مهربانی‌ها و دلگرمی‌هایت.<br>
+      شاید همیشه نتوانم با کلمات بگویم چقدر دوستت دارم،<br>
+      اما از ته قلبم به داشتن تو افتخار می‌کنم.<br>
+      امیدوارم همیشه سالم، شاد و سربلند باشی.
+    </p>
+    <button onclick="showSurprise()">🎁 یک سورپرایز برای بابا</button>
+    <div id="surprise">بابای قهرمانم، دوستت دارم؛<br>تو یکی از بزرگ‌ترین نعمت‌های زندگی منی. ❤️</div>
+  </section>
+  <footer>با عشق ساخته شده ❤️ | روز پدر مبارک</footer>
+</div>
+<script>
+function showSurprise(){
+ const box=document.getElementById('surprise');
+ box.style.display=box.style.display==='block'?'none':'block';
+}
+for(let i=0;i<18;i++){
+ const p=document.createElement('div');p.className='petal';p.textContent=Math.random()>.5?'❤':'✦';
+ p.style.left=Math.random()*100+'vw';p.style.animationDuration=(7+Math.random()*9)+'s';
+ p.style.animationDelay=(-Math.random()*14)+'s';p.style.fontSize=(12+Math.random()*18)+'px';
+ document.body.appendChild(p);
+}
+</script>
+</body>
+</html>
