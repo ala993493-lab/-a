@@ -1,35 +1,200 @@
+
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>شب یلدا مبارک ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>روز پدر مبارک ❤️</title>
+
 <style>
-*{box-sizing:border-box}
-body{margin:0;min-height:100vh;display:grid;place-items:center;padding:22px;
-font-family:Tahoma,Arial,sans-serif;color:#fff;
-background:radial-gradient(circle at 50% 15%,#7d1527 0,#3c0715 42%,#15050c 100%);}
-.card{width:min(100%,620px);text-align:center;padding:42px 24px 38px;
-border:1px solid rgba(255,220,170,.45);border-radius:28px;
-background:rgba(25,5,12,.58);box-shadow:0 20px 70px #0008;position:relative;overflow:hidden}
-.card:before,.card:after{content:"✦";position:absolute;color:#ffd98a;font-size:34px;opacity:.8}
-.card:before{top:18px;right:22px}.card:after{bottom:18px;left:22px}
-.emoji{font-size:54px;margin-bottom:12px}
-h1{font-size:clamp(30px,7vw,48px);margin:8px 0 22px;color:#ffe2a3}
-p{font-size:clamp(17px,4vw,21px);line-height:2.1;margin:0 auto;max-width:490px}
-.wish{color:#ffe6c1;margin-top:10px}
-.fruit{font-size:48px;margin:26px 0 14px}
-.small{font-size:13px;color:#e9c9c9;margin-top:20px}
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Tahoma, Arial;
+  color: white;
+  text-align: center;
+  background: radial-gradient(circle at top, #4b1019, #18090d, #050505);
+  overflow-x: hidden;
+}
+
+.wrap {
+  width: 92%;
+  max-width: 900px;
+  margin: auto;
+  padding: 35px 0;
+}
+
+.top {
+  color: #ffb4bb;
+  font-size: 15px;
+}
+
+h1 {
+  font-size: clamp(38px, 8vw, 76px);
+  margin: 20px 0;
+  text-shadow: 0 0 24px #e32636;
+}
+
+h1 span {
+  color: #ff4051;
+}
+
+.heart {
+  font-size: 70px;
+  margin: 20px;
+  filter: drop-shadow(0 0 18px red);
+}
+
+.subtitle {
+  font-size: 20px;
+  line-height: 2;
+}
+
+.card {
+  margin: 30px auto;
+  padding: 28px 22px;
+  max-width: 680px;
+  background: linear-gradient(145deg, #1c1517, #0c0b0c);
+  border: 1px solid #9f2938;
+  border-radius: 24px;
+  box-shadow: 0 18px 55px #0009;
+}
+
+.card h2 {
+  color: #ff6471;
+}
+
+.message {
+  font-size: 18px;
+  line-height: 2.5;
+}
+
+button {
+  border: none;
+  border-radius: 30px;
+  padding: 15px 27px;
+  font-size: 16px;
+  font-weight: bold;
+  background: linear-gradient(135deg, #ff5363, #b50d23);
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  transform: translateY(-3px);
+}
+
+#surprise {
+  display: none;
+  margin-top: 22px;
+  padding: 20px;
+  background: #310d13;
+  color: #ffdce0;
+  border-radius: 16px;
+  line-height: 2;
+  font-size: 19px;
+}
+
+footer {
+  margin-top: 36px;
+  color: #bd9da1;
+}
+
+.petal {
+  position: fixed;
+  top: -30px;
+  color: #ed3147;
+  opacity: .55;
+  animation: fall linear infinite;
+  z-index: 0;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(360deg);
+  }
+}
 </style>
 </head>
+
 <body>
-<main class="card">
-  <div class="emoji">🌙✨</div>
-  <h1>شب یلدا مبارک ❤️</h1>
-  <p>امیدوارم بلندترین شب سال،<br>پر از شادی، عشق، سلامتی و لحظه‌های قشنگ<br>در کنار خانواده و عزیزانت باشه.</p>
-  <p class="wish">دلت همیشه گرم و لبخندت همیشه ماندگار! 🍉</p>
-  <div class="fruit">🍉 ❤️ 🍊</div>
-  <div class="small">با آرزوی بهترین‌ها برای شما</div>
-</main>
+
+<div class="wrap">
+
+  <div class="top">
+    یک تبریک کوچک، برای یک قهرمان بزرگ
+  </div>
+
+  <div class="heart">❤️</div>
+
+  <h1>
+    روز پدر <span>مبارک</span>
+  </h1>
+
+  <p class="subtitle">
+    بابا جان، تو قهرمان همیشگی زندگی منی!
+  </p>
+
+  <section class="card">
+
+    <h2>برای بهترین بابای دنیا</h2>
+
+    <p class="message">
+      بابای عزیزم،<br>
+      ممنونم برای تمام زحمت‌ها و مهربانی‌هایت.<br>
+      شاید همیشه نتوانم با کلمات بگویم چقدر دوستت دارم،<br>
+      اما از ته قلبم به داشتن تو افتخار می‌کنم.<br>
+      امیدوارم همیشه سالم، شاد و سربلند باشی.
+    </p>
+
+    <button onclick="showSurprise()">
+      🎁 یک سورپرایز برای بابا
+    </button>
+
+    <div id="surprise">
+      بابای قهرمانم، دوستت دارم؛<br>
+      تو یکی از بزرگ‌ترین نعمت‌های زندگی منی. ❤️
+    </div>
+
+  </section>
+
+  <footer>
+    با عشق ساخته شده ❤️ | روز پدر مبارک
+  </footer>
+
+</div>
+
+<script>
+function showSurprise() {
+  const box = document.getElementById("surprise");
+
+  box.style.display =
+    box.style.display === "block" ? "none" : "block";
+}
+
+for (let i = 0; i < 18; i++) {
+  const p = document.createElement("div");
+
+  p.className = "petal";
+  p.textContent = Math.random() > .5 ? "❤" : "✦";
+
+  p.style.left = Math.random() * 100 + "vw";
+  p.style.animationDuration =
+    (7 + Math.random() * 9) + "s";
+
+  p.style.animationDelay =
+    (-Math.random() * 14) + "s";
+
+  p.style.fontSize =
+    (12 + Math.random() * 18) + "px";
+
+  document.body.appendChild(p);
+}
+</script>
+
 </body>
 </html>
